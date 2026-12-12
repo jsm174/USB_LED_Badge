@@ -3,7 +3,9 @@
 #include <stdint.h>
 #include <stdbool.h>
 #include <string.h>
+#if !defined(__APPLE__)
 #include <byteswap.h>
+#endif
 //#include <libusb-1.0/libusb.h>
 //#include <hidapi/hidapi.h>
 #include <getopt.h>
